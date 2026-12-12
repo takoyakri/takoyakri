@@ -1,3 +1,4 @@
+<img width="1280" height="1280" alt="thesquad3" src="https://github.com/user-attachments/assets/dd947f6f-390d-4bee-b669-53ce8cf57ca6" />
 ## Hi there 👋
 
 <!--
